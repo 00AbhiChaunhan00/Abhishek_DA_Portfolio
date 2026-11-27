@@ -3,6 +3,23 @@ import { motion } from 'framer-motion'
 import { Github, ExternalLink } from 'lucide-react'
 
 const PROJECTS = [
+  { 
+    title: 'Retail Demand & Forecast Analytics',
+    desc: 'Developed an end-to-end retail analytics solution using AWS, SQL, dbt, Python, and Power BI. Analyzed 73K+ records to identify demand forecasting bias, evaluate forecast accuracy across products and stores, investigate inventory gaps, and generate data-driven business recommendations.',
+     ss: '/Project3Logo.png',
+    tech: [
+  "Power BI",
+  "SQL",
+  "Python",
+  "AWS S3",
+  "AWS Glue",
+  "Amazon Athena",
+  "Amazon Redshift",
+  "dbt",
+  "DAX"],
+    live: 'https://app.powerbi.com/view?r=eyJrIjoiZGVmOTJmZDYtNWI1Ni00NjBiLWJiZjgtZjlhNDQ0MTAyMjdmIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9',
+    code: 'YOUR_PROJECT_3_GITHUB_REPO_LINK'
+},
   {
     title: 'Business Performance & Decision Analytics',
     desc: 'Built a 1M+ record Business Analytics solution using Power BI, SQL, MySQL, DAX, Power Query, and n8n. Identified a $54.65M profitability gap and added Alerts, RCA, and automated data validation.',
