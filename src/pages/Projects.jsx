@@ -6,7 +6,7 @@ const PROJECTS = [
   { 
     title: 'Retail Demand & Forecast Analytics',
     desc: 'Developed an end-to-end retail analytics solution using AWS, SQL, dbt, Python, and Power BI. Analyzed 73K+ records to identify demand forecasting bias, evaluate forecast accuracy across products and stores, investigate inventory gaps, and generate data-driven business recommendations.',
-     ss: '/Project3Logo.png',
+     ss: '/project3_thumnail.png',
     tech: [
   "Power BI",
   "SQL",
@@ -18,7 +18,7 @@ const PROJECTS = [
   "dbt",
   "DAX"],
     live: 'https://app.powerbi.com/view?r=eyJrIjoiZGVmOTJmZDYtNWI1Ni00NjBiLWJiZjgtZjlhNDQ0MTAyMjdmIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9',
-    code: 'YOUR_PROJECT_3_GITHUB_REPO_LINK'
+    code: 'https://github.com/00AbhiChaunhan00/Retail-Demand-Forecast-Performance-Inventory-Analytics'
 },
   {
     title: 'Business Performance & Decision Analytics',
@@ -38,7 +38,7 @@ const PROJECTS = [
   {
   title: 'Customer Behavior & Revenue Analytics',
   desc: 'Built a customer analytics solution using Power BI, SQL, MySQL, DAX, and RFM Analysis to analyze customer value, retention, churn, and revenue concentration. Identified that the top 20% of customers contribute ~45.5% of revenue and highlighted high-value At-Risk customers for retention prioritization.',
-  ss: '/Project2Logo.png',
+  ss: '/project2_thumnail.png',
   tech: ["Power BI",
     "SQL",
     "MySQL",
