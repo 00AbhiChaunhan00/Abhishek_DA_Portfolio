@@ -9,7 +9,8 @@ import gmailLogo from '../../public/gmail.png'
 import whatsappLogo from '../../public/whatsapp.png'
 import instagramLogo from '../../public/insta.png'
 
-const resumeId = "1-xiU2PYMWQYRQdSQ-qTEhs6r9_msJWSf";
+// Updated Resume Google Drive Link
+const resumeId = "1Vb-_riLrNPrtTslgZG-rzT6H6Fs9uNkx";
 const resumeView = `https://drive.google.com/file/d/${resumeId}/preview`;
 const resumeDownload = `https://drive.google.com/uc?export=download&id=${resumeId}`;
 
@@ -17,72 +18,76 @@ const experience = [
   {
     role: "Data Analyst Intern",
     company: "AtliQ Technologies",
-    date: "08/2026 – 09/2026",
+    date: "Oct 2026 – Nov 2026",
     location: "",
-    tools: "SQL, MySQL, Power BI, Excel, Data Modeling, Power Query",
+    tools: "Python, MySQL, Power BI",
     bullets: [
-      "Executed data cleaning and reporting tasks while working on practical analytics assignments.",
-      "Contributed to a client Social Media Analytics project, analyzing YouTube and Instagram datasets.",
-      "Produced structured analytical outputs from cleaned data to support reporting and project analysis.",
+      "Cleaned and validated datasets using Python, preparing reliable, analysis-ready data for reporting and further analysis.",
+      "Executed MySQL queries and ad-hoc analysis to evaluate revenue, trip trends, city performance, and passenger behaviour.",
+      "Developed the GoodCabs Power BI dashboard to analyze revenue, city performance, and passenger trends.",
     ],
   },
   {
-    role: "MIS & Reporting Associate",
+    role: "MIS & Reporting Associate (Part-time)",
     company: "Vinod Electronics Store",
-    date: "02/2026 – 08/2026",
+    date: "Mar 2026 – Sep 2026",
     location: "Etah, Uttar Pradesh",
-    tools: "Excel, Power Query, Power Pivot, Pivot Tables",
+    tools: "Excel",
     bullets: [
       "Maintained daily sales, billing, expense, and transaction records using Excel, ensuring accurate and organized business data.",
-      "Compiled monthly sales and expense reports to track business performance and operational costs.",
-      "Organized customer, inventory, and transaction data into structured Excel records to support daily reporting and operational decisions.",
+      "Consolidated monthly sales and expense data into reports to monitor business performance and operating costs.",
+      "Tracked customer and inventory records in Excel to support stock monitoring and daily operational reporting.",
     ],
   },
 ];
 
 const projects = [
   {
-    title: "Business Performance & Decision Analytics",
-    tools: "Power BI · SQL · MySQL · DAX · Power Query · n8n",
+    title: "Retail Demand, Forecast & Inventory Analytics",
+    tools: "Power BI · SQL · Python · AWS · dbt",
     bullets: [
-      "Built an 8-page Power BI decision-support solution on 1M+ records, integrating Finance, Sales, Customer/Product, Supply Chain, Executive, Alerts and RCA views.",
-      "Analyzed $823.85M sales (+207.4% YoY) generating -$54.65M Net Profit, tracing loss drivers from region to product using root-cause analysis.",
-      "Automated CSV-to-MySQL ingestion with n8n, adding data validation, approval controls and profitability, forecast and inventory exception monitoring.",
+      "Engineered an end-to-end analytics pipeline using AWS S3, Glue, Athena, Redshift and dbt, processing 73,100+ retail records into a 3-page Power BI dashboard.",
+      "Measured forecast error at 6.09% WAPE and identified +3.71% overall forecast bias, revealing consistent demand overestimation across stores and products.",
+      "Validated systematic over-forecasting through 5 SQL business analyses and Python statistical testing; found 66.74% of records over-forecasted and translated findings into inventory planning recommendations.",
     ],
     github:
-      "https://github.com/00AbhiChaunhan00/Business-Performance-Decision-Analytics",
-    live: "https://app.powerbi.com/view?r=eyJrIjoiZTBjYTJiZmEtODg4NS00Y2Q5LTgxODgtMjZmYjhjZjVjMjA0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9",
-    video: "https://lnkd.in/p/g39KAq7E",
+      "https://github.com/00AbhiChaunhan00/Retail-Demand-Forecast-Performance-Inventory-Analytics",
+    live:
+      "https://app.powerbi.com/view?r=eyJrIjoiZGVmOTJmZDYtNWI1Ni00NjBiLWJiZjgtZjlhNDQ0MTAyMjdmIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9",
   },
   {
     title: "Customer Behavior & Revenue Analytics",
     tools: "Power BI · MySQL · SQL · DAX · RFM Analysis",
     bullets: [
-      "Developed a 4-page Power BI customer analytics dashboard to track revenue, customer value, retention, churn and behavioral drivers.",
-      "Segmented customers into five RFM groups, identifying approximately 45.5% revenue contribution from the top 20% of customers and ₹133.6M At-Risk revenue.",
-      "Completed eight SQL business analyses across revenue concentration, retention, churn, purchase frequency and customer drivers.",
+      "Developed a 4-page Power BI customer analytics dashboard using MySQL, DAX, and RFM analysis to track revenue, customer value, retention, churn, and behavioral drivers.",
+      "Segmented customers into 5 RFM groups, identifying ~45.5% revenue contribution from the top 20% of customers and ₹133.6M At-Risk revenue for retention prioritization.",
+      "Completed 8 SQL business analyses covering revenue concentration, retention, churn, and customer behaviour, using AI-assisted analytical reasoning to refine findings and formulate retention and cross-sell recommendations.",
     ],
     github:
       "https://github.com/00AbhiChaunhan00/Customer-Behavior-Revenue-Analytics",
-    live: "https://app.powerbi.com/view?r=eyJrIjoiZjQzOTkzNTMtZGJhNS00MzljLTg2NTItOGI0NmM2MzY0NGRlIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9",
-    video: "your_kinof_link",
+    live:
+      "https://app.powerbi.com/view?r=eyJrIjoiZjQzOTkzNTMtZGJhNS00MzljLTg2NTItOGI0NmM2MzY0NGRlIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9",
   },
   {
-    title: "Sales & Financial Performance Analytics",
-    tools: "Excel · Power Query · Pivot Tables · Power Pivot",
+    title: "Business Performance & Decision Analytics",
+    tools: "Power BI · SQL · n8n",
     bullets: [
-      "Prepared four-year sales and financial reports to analyze customer performance, market sales versus targets, and profit and loss across fiscal years.",
-      "Designed interactive Excel reports with Pivot Tables, Power Pivot and DAX to track KPIs and identify performance gaps.",
+      "Built an 8-page Power BI decision-support solution on 1M+ records, integrating Finance, Sales, Customer/Product, Supply Chain, Executive, Alerts and RCA views using SQL/MySQL, Power Query and DAX.",
+      "Diagnosed $823.85M sales (+207.4% YoY) generating -$54.65M Net Profit, tracing loss drivers from region to product using RCA.",
+      "Automated CSV-to-MySQL ingestion using n8n, with data validation, approvals, and exception alerts for business reporting.",
     ],
     github:
-      "https://github.com/00AbhiChaunhan00/Excel-Sales-Analytics-Report",
+      "https://github.com/00AbhiChaunhan00/Business-Performance-Decision-Analytics",
+    live:
+      "https://app.powerbi.com/view?r=eyJrIjoiZTBjYTJiZmEtODg4NS00Y2Q5LTgxODgtMjZmYjhjZjVjMjA0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9",
+    video: "https://lnkd.in/p/g39KAq7E",
   },
   {
     title: "NYC Taxi Revenue & Payment Behavior Analysis",
-    tools: "Python · MySQL · Pandas · NumPy · Statistical Analysis",
+    tools: "Python · MySQL · Statistical Analysis",
     bullets: [
-      "Analyzed 2.7M+ NYC taxi trips to identify payment, fare, distance, passenger and revenue patterns.",
-      "Completed six SQL business analyses and Welch's t-test, identifying a $0.19 average fare difference between cash and credit-card trips.",
+      "Analyzed 2.7M+ NYC taxi trips using Python, Pandas, NumPy, MySQL to identify fare and payment patterns; leveraged ChatGPT for SQL development, Python debugging, and analytical problem-solving.",
+      "Conducted 6 SQL business analyses and Welch’s T-Test, applying data cleaning and hypothesis testing to identify a statistically significant $0.19 average fare difference between Cash and Credit Card trips.",
     ],
     github:
       "https://github.com/00AbhiChaunhan00/NYC-Taxi-Revenue-Payment-Behavior-Analysis",
@@ -91,53 +96,44 @@ const projects = [
 
 const skills = [
   {
-    name: "Excel",
+    name: "SQL & Databases",
     detail:
-      "Pivot Tables, Charts, XLOOKUP, VLOOKUP, Power Pivot, Power Query, Data Cleaning",
+      "MySQL, PostgreSQL, Joins, Aggregations, Subqueries, CTEs, Window Functions",
   },
   {
-    name: "SQL",
+    name: "Microsoft Excel",
     detail:
-      "Joins, Aggregations, Subqueries, CTEs, Window Functions, Data Extraction",
+      "Advanced Excel, Pivot Tables, XLOOKUP, VLOOKUP, Power Pivot",
   },
   {
-    name: "Power BI",
+    name: "Power BI & Business Intelligence",
     detail:
-      "Dashboard Development, Data Modeling, DAX, Power Query, ETL, KPI Reporting",
+      "Dashboard Development, DAX, Data Modelling, KPI Reporting, Data Visualization",
   },
   {
-    name: "Business Reporting",
+    name: "Python & Data Analysis",
     detail:
-      "MIS Reporting, Sales Reporting, Expense Reporting, Inventory Reporting",
+      "Pandas, NumPy, Data Cleaning, Data Transformation, Exploratory Data Analysis (EDA)",
   },
   {
-    name: "Python",
+    name: "Cloud & Data Engineering",
     detail:
-      "Pandas, NumPy, Data Cleaning, Data Analysis, Visualization, Data Integration",
+      "AWS S3, AWS Glue, Amazon Athena, Amazon Redshift, dbt, ETL Pipelines",
   },
   {
-    name: "Workflow Automation",
+    name: "Business Analytics & Automation",
     detail:
-      "n8n, AI-Assisted Workflows, Data Validation, Reporting Automation",
-  },
-  {
-    name: "Databases & Data Engineering",
-    detail: "MySQL, PostgreSQL, AWS, Databricks, dbt, Data Modeling",
-  },
-  {
-    name: "Statistics & Tools",
-    detail:
-      "Hypothesis Testing, Matplotlib, Jupyter Notebook, Git, GitHub, VS Code",
+      "MIS Reporting, Data Validation, AI-Assisted SQL & Python Development, n8n Workflow Automation",
   },
 ];
 
 const quickLinks = [
-    { img: githubLogo, title: 'GitHub', link: 'https://github.com/00AbhiChaunhan00' },
-    { img: linkedinLogo, title: 'LinkedIn', link: 'https://www.linkedin.com/in/00abhichauhan00/' },
-    { img: gmailLogo, title: 'Email', link: 'mailto:00abhichauhann00@gmail.com' },
-    { img: whatsappLogo, title: 'WhatsApp', link: 'https://wa.me/+917217645866' },
-    { img: instagramLogo, title: 'Instagram', link: 'https://www.instagram.com/004bhichauhan00/' }
-  ]
+  { img: githubLogo, title: 'GitHub', link: 'https://github.com/00AbhiChaunhan00' },
+  { img: linkedinLogo, title: 'LinkedIn', link: 'https://www.linkedin.com/in/00abhichauhan00/' },
+  { img: gmailLogo, title: 'Email', link: 'mailto:00abhichauhann00@gmail.com' },
+  { img: whatsappLogo, title: 'WhatsApp', link: 'https://wa.me/917217645866' },
+  { img: instagramLogo, title: 'Instagram', link: 'https://www.instagram.com/004bhichauhan00/' }
+];
 
 const certifications = [
   {
@@ -204,7 +200,7 @@ export default function Resume() {
           <div className="ar-profile-info">
             <h2>Abhishek Singh Chauhan</h2>
             <p className="ar-role">
-              Data Analytics &amp; Business Reporting
+              Entry-Level Data Analyst
             </p>
             <p className="ar-muted">New Delhi, India</p>
 
@@ -226,12 +222,13 @@ export default function Resume() {
           <div className="ar-summary">
             <strong>Professional Summary</strong>
             <p>
-              Data Analytics and Business Reporting professional with
-              hands-on experience in Advanced Excel, SQL, Power BI, Python,
-              DAX, Power Query and Power Pivot. Experienced in data cleaning,
-              dashboard development, KPI reporting, business analysis and
-              workflow automation through practical analytics projects and
-              reporting experience.
+              Entry-level Data Analyst with hands-on experience gained
+              through analytics internships, practical projects, and MIS
+              reporting. Skilled in Advanced Excel, SQL, Power BI, Python,
+              DAX, Power Query, and Power Pivot. Experienced in data
+              cleaning, dashboard development, KPI reporting, AI-assisted
+              data analytics, business analysis, and workflow automation
+              to support data-driven business decisions.
             </p>
           </div>
         </div>
@@ -270,10 +267,10 @@ export default function Resume() {
           <article className="ar-entry">
             <div className="ar-entry-heading">
               <h3>Bachelor of Technology — Computer Science &amp; Engineering</h3>
-              <span className="ar-date">08/2023 – 07/2027</span>
+              <span className="ar-date">Aug 2023 – Sep 2027</span>
             </div>
             <p className="ar-muted">
-              Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+              Dr. A.P.J Abdul Kalam Technical University (AKTU)
             </p>
           </article>
         </section>
@@ -355,34 +352,34 @@ export default function Resume() {
              </motion.div>
 
         {/* PDF Viewer */}
-<motion.div
-  initial={{ opacity: 0 }}
-  animate={{ opacity: 1 }}
-  transition={{ delay: 1.2 }}
-  className="ar-pdf"
->
-  <iframe
-    src={resumeView}
-    title="Abhishek Singh Chauhan Resume"
-    loading="lazy"
-    style={{
-      width: "100%",
-      height: "650px",
-      border: "none",
-      background: "#111",
-      display: "block",
-    }}
-  />
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2 }}
+          className="ar-pdf"
+        >
+          <iframe
+            src={resumeView}
+            title="Abhishek Singh Chauhan Resume"
+            loading="lazy"
+            style={{
+              width: "100%",
+              height: "650px",
+              border: "none",
+              background: "#111",
+              display: "block",
+            }}
+          />
 
-  <a
-    className="ar-pdf-link"
-    href={`https://drive.google.com/file/d/${resumeId}/view`}
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Open PDF in a new tab ↗
-  </a>
-</motion.div>
+          <a
+            className="ar-pdf-link"
+            href={`https://drive.google.com/file/d/${resumeId}/view`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open PDF in a new tab ↗
+          </a>
+        </motion.div>
       </motion.div>
     </section>
   );
