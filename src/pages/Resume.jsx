@@ -1,4 +1,3 @@
-
 import React from "react";
 import { motion } from "framer-motion";
 import "../CSS/Resume.css";
@@ -10,7 +9,8 @@ import whatsappLogo from '../../public/whatsapp.png'
 import instagramLogo from '../../public/insta.png'
 
 // Updated Resume Google Drive Link
-const resumeId = "1Vb-_riLrNPrtTslgZG-rzT6H6Fs9uNkx";
+const resumeId = "1ZxjOFUUHrOn4Ti9wxmyv72FQJtus5Xz4";
+
 const resumeView = `https://drive.google.com/file/d/${resumeId}/preview`;
 const resumeDownload = `https://drive.google.com/uc?export=download&id=${resumeId}`;
 
@@ -23,8 +23,8 @@ const experience = [
     tools: "Python, MySQL, Power BI",
     bullets: [
       "Cleaned and validated datasets using Python, preparing reliable, analysis-ready data for reporting and further analysis.",
-      "Executed MySQL queries and ad-hoc analysis to evaluate revenue, trip trends, city performance, and passenger behaviour.",
-      "Developed the GoodCabs Power BI dashboard to analyze revenue, city performance, and passenger trends.",
+      "Executed 8 MySQL queries and ad-hoc analysis to evaluate revenue, trip trends, city performance, and passenger behaviour.",
+      "Developed the GoodCabs Power BI dashboard to present key transportation KPIs and business trends.",
     ],
   },
   {
@@ -32,7 +32,7 @@ const experience = [
     company: "Vinod Electronics Store",
     date: "Mar 2026 – Sep 2026",
     location: "Etah, Uttar Pradesh",
-    tools: "Excel",
+    tools: "Advanced Excel",
     bullets: [
       "Maintained daily sales, billing, expense, and transaction records using Excel, ensuring accurate and organized business data.",
       "Consolidated monthly sales and expense data into reports to monitor business performance and operating costs.",
@@ -57,7 +57,7 @@ const projects = [
   },
   {
     title: "Customer Behavior & Revenue Analytics",
-    tools: "Power BI · MySQL · SQL · DAX · RFM Analysis",
+    tools: "Power BI · MySQL",
     bullets: [
       "Developed a 4-page Power BI customer analytics dashboard using MySQL, DAX, and RFM analysis to track revenue, customer value, retention, churn, and behavioral drivers.",
       "Segmented customers into 5 RFM groups, identifying ~45.5% revenue contribution from the top 20% of customers and ₹133.6M At-Risk revenue for retention prioritization.",
@@ -86,8 +86,8 @@ const projects = [
     title: "NYC Taxi Revenue & Payment Behavior Analysis",
     tools: "Python · MySQL · Statistical Analysis",
     bullets: [
-      "Analyzed 2.7M+ NYC taxi trips using Python, Pandas, NumPy, MySQL to identify fare and payment patterns; leveraged ChatGPT for SQL development, Python debugging, and analytical problem-solving.",
-      "Conducted 6 SQL business analyses and Welch’s T-Test, applying data cleaning and hypothesis testing to identify a statistically significant $0.19 average fare difference between Cash and Credit Card trips.",
+      "Analyzed 2.7M+ NYC taxi trips using Python, Pandas, NumPy, MySQL to identify fare and payment patterns; leveraged ChatGPT for SQL development and Python debugging.",
+      "Applied 6 SQL analyses and Welch’s t-test, using data cleaning and hypothesis testing to identify a statistically significant $0.19 average fare difference between Cash and Credit Card trips.",
     ],
     github:
       "https://github.com/00AbhiChaunhan00/NYC-Taxi-Revenue-Payment-Behavior-Analysis",
@@ -128,11 +128,31 @@ const skills = [
 ];
 
 const quickLinks = [
-  { img: githubLogo, title: 'GitHub', link: 'https://github.com/00AbhiChaunhan00' },
-  { img: linkedinLogo, title: 'LinkedIn', link: 'https://www.linkedin.com/in/00abhichauhan00/' },
-  { img: gmailLogo, title: 'Email', link: 'mailto:00abhichauhann00@gmail.com' },
-  { img: whatsappLogo, title: 'WhatsApp', link: 'https://wa.me/917217645866' },
-  { img: instagramLogo, title: 'Instagram', link: 'https://www.instagram.com/004bhichauhan00/' }
+  {
+    img: githubLogo,
+    title: 'GitHub',
+    link: 'https://github.com/00AbhiChaunhan00'
+  },
+  {
+    img: linkedinLogo,
+    title: 'LinkedIn',
+    link: 'https://www.linkedin.com/in/00abhichauhan00/'
+  },
+  {
+    img: gmailLogo,
+    title: 'Email',
+    link: 'mailto:00abhichauhann00@gmail.com'
+  },
+  {
+    img: whatsappLogo,
+    title: 'WhatsApp',
+    link: 'https://wa.me/917217645866'
+  },
+  {
+    img: instagramLogo,
+    title: 'Instagram',
+    link: 'https://www.instagram.com/004bhichauhan00/'
+  }
 ];
 
 const certifications = [
@@ -208,7 +228,11 @@ export default function Resume() {
               <a href="mailto:00abhichauhann00@gmail.com">
                 00abhichauhann00@gmail.com
               </a>
-              <a href="tel:+917217645866">+91 7217645866</a>
+
+              <a href="tel:+917217645866">
+                +91 7217645866
+              </a>
+
               <a
                 href="https://www.linkedin.com/in/00abhichauhan00/"
                 target="_blank"
@@ -242,6 +266,7 @@ export default function Resume() {
                 <h3>
                   {job.role} <span>| {job.company}</span>
                 </h3>
+
                 <span className="ar-date">{job.date}</span>
               </div>
 
@@ -264,11 +289,18 @@ export default function Resume() {
 
         <section className="ar-section">
           <SectionHeading>Education</SectionHeading>
+
           <article className="ar-entry">
             <div className="ar-entry-heading">
-              <h3>Bachelor of Technology — Computer Science &amp; Engineering</h3>
-              <span className="ar-date">Aug 2023 – Sep 2027</span>
+              <h3>
+                Bachelor of Technology — Computer Science &amp; Engineering
+              </h3>
+
+              <span className="ar-date">
+                Aug 2023 – Sep 2027
+              </span>
             </div>
+
             <p className="ar-muted">
               Dr. A.P.J Abdul Kalam Technical University (AKTU)
             </p>
@@ -281,6 +313,7 @@ export default function Resume() {
           {projects.map((project) => (
             <article className="ar-entry" key={project.title}>
               <h3>{project.title}</h3>
+
               <p className="ar-tools">{project.tools}</p>
 
               <ul>
@@ -290,9 +323,17 @@ export default function Resume() {
               </ul>
 
               <div className="ar-project-links">
-                <ExternalLink href={project.github}>View Project</ExternalLink>
-                <ExternalLink href={project.live}>Live Dashboard</ExternalLink>
-                <ExternalLink href={project.video}>Video Presentation</ExternalLink>
+                <ExternalLink href={project.github}>
+                  View Project
+                </ExternalLink>
+
+                <ExternalLink href={project.live}>
+                  Live Dashboard
+                </ExternalLink>
+
+                <ExternalLink href={project.video}>
+                  Video Presentation
+                </ExternalLink>
               </div>
             </article>
           ))}
@@ -300,6 +341,7 @@ export default function Resume() {
 
         <section className="ar-section">
           <SectionHeading>Skills</SectionHeading>
+
           <dl className="ar-skills">
             {skills.map((skill) => (
               <div key={skill.name}>
@@ -312,6 +354,7 @@ export default function Resume() {
 
         <section className="ar-section">
           <SectionHeading>Certifications</SectionHeading>
+
           <ul className="ar-certifications">
             {certifications.map((certificate) => (
               <li key={certificate.title}>
@@ -322,34 +365,38 @@ export default function Resume() {
                 >
                   {certificate.title} ↗
                 </a>
+
                 <span> — {certificate.org}</span>
               </li>
             ))}
           </ul>
         </section>
 
-       <motion.div className="quick-links">
-               <div className="quick-links-list">
-                 {quickLinks.map((item, i) => (
-                   <motion.a
-                     key={i}
-                     href={item.link}
-                     title={item.title}
-                     target="_blank"
-                     rel="noopener noreferrer"
-                     whileHover={{ scale: 1.15, rotate: 5 }}
-                     transition={{ type: 'spring', stiffness: 250 }}
-                   >
-                     <motion.img
-                       src={item.img}
-                       alt={item.title}
-                       whileHover={{ filter: 'drop-shadow(0 0 15px var(--accent)) brightness(1.2)' }}
-                       className="quick-link-img"
-                     />
-                   </motion.a>
-                 ))}
-               </div>
-             </motion.div>
+        <motion.div className="quick-links">
+          <div className="quick-links-list">
+            {quickLinks.map((item, i) => (
+              <motion.a
+                key={i}
+                href={item.link}
+                title={item.title}
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.15, rotate: 5 }}
+                transition={{ type: 'spring', stiffness: 250 }}
+              >
+                <motion.img
+                  src={item.img}
+                  alt={item.title}
+                  whileHover={{
+                    filter:
+                      'drop-shadow(0 0 15px var(--accent)) brightness(1.2)'
+                  }}
+                  className="quick-link-img"
+                />
+              </motion.a>
+            ))}
+          </div>
+        </motion.div>
 
         {/* PDF Viewer */}
         <motion.div
