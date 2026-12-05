@@ -60,7 +60,7 @@ const PROJECTS = [
   {
   title: 'Automated Cold Email Outreach & Tracking System',
   desc: 'Built an end-to-end email outreach automation system using n8n, Gmail, Google Sheets, and Google Drive. Automated personalized cold emails with resume and cover letter attachments, tracked email delivery failures and incoming replies, and maintained outreach statuses in Google Sheets through three connected workflows.',
-  ss: '/cold-email-thumbnail.png',
+  ss: '/Cold Email Automation Dashboard.png',
   tech: [
     "n8n",
     "Gmail",
