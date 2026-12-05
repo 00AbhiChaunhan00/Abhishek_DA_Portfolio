@@ -6,7 +6,7 @@ const PROJECTS = [
   { 
     title: 'Retail Demand & Forecast Analytics',
     desc: 'Developed an end-to-end retail analytics solution using AWS, SQL, dbt, Python, and Power BI. Analyzed 73K+ records to identify demand forecasting bias, evaluate forecast accuracy across products and stores, investigate inventory gaps, and generate data-driven business recommendations.',
-     ss: '/project3_thumnail.png',
+     ss: '/thumbnail3.png',
     tech: [
   "Power BI",
   "SQL",
@@ -23,7 +23,7 @@ const PROJECTS = [
   {
     title: 'Business Performance & Decision Analytics',
     desc: 'Built a 1M+ record Business Analytics solution using Power BI, SQL, MySQL, DAX, Power Query, and n8n. Identified a $54.65M profitability gap and added Alerts, RCA, and automated data validation.',
-    ss: '/Project1Logo.png',
+    ss: '/thumbnail1.png',
     tech: ["Power BI",
     "SQL",
     "MySQL",
@@ -38,7 +38,7 @@ const PROJECTS = [
   {
   title: 'Customer Behavior & Revenue Analytics',
   desc: 'Built a customer analytics solution using Power BI, SQL, MySQL, DAX, and RFM Analysis to analyze customer value, retention, churn, and revenue concentration. Identified that the top 20% of customers contribute ~45.5% of revenue and highlighted high-value At-Risk customers for retention prioritization.',
-  ss: '/project2_thumnail.png',
+  ss: '/thumbnail2.png',
   tech: ["Power BI",
     "SQL",
     "MySQL",
