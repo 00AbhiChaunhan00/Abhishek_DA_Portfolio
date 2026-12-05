@@ -17,7 +17,7 @@ const CERTS = {
       org: "AtliQ Technologies",
       date: "2026",
       img: "/certs/Intership1_certs.png", 
-      link: "https://codebasics.io/certificate/CB-VI-87-733458",
+      link: "https://virtual-internships.careertorch.io/virtual-internships/virtual-internship-career-torch/certificate/CT-2026-BA5BD1ABE9D7",
     },
     {
       title: "Data Analytics Job Simulation",
