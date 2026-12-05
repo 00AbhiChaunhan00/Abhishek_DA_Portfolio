@@ -58,6 +58,21 @@ const PROJECTS = [
   code: 'https://github.com/00AbhiChaunhan00/NYC-Taxi-Revenue-Payment-Behavior-Analysis'
 },
   {
+  title: 'Automated Cold Email Outreach & Tracking System',
+  desc: 'Built an end-to-end email outreach automation system using n8n, Gmail, Google Sheets, and Google Drive. Automated personalized cold emails with resume and cover letter attachments, tracked email delivery failures and incoming replies, and maintained outreach statuses in Google Sheets through three connected workflows.',
+  ss: '/cold-email-thumbnail.png',
+  tech: [
+    "n8n",
+    "Gmail",
+    "Google Sheets",
+    "Google Drive",
+    "JavaScript",
+    "Workflow Automation"
+  ],
+  live: '',
+  code: 'https://github.com/00AbhiChaunhan00/cold-email-outreach-automation'
+},
+  {
     title: '📊 ProfileX – Data Profiler',
     desc: 'Smart data profiling and preprocessing web app for CSV datasets — feature summary, missing value handling, and visualization.',
     ss: '/ProfileX.png',
